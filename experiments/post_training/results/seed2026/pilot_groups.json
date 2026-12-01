@@ -1,0 +1,1402 @@
+[
+  {
+    "task": "compare",
+    "key": "compare/3/5/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/9/5/larger",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/5/9/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/8/0",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/5/3",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/0/1/larger",
+    "rewards": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/8/0/larger",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/6/7/larger",
+    "rewards": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/7/6/larger",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/7/4/larger",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/2/6/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/6/7",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/7/4/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/1/0/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/1/0/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/2/6/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/6/2",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/3/4/larger",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/7/4/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/6/2/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/7/6/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/4/7/larger",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/4/7/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/3/4/smaller",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/5/3/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/7/6/smaller",
+    "rewards": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/3/4",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/8/0/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/4/3",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/6/7/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/9/5/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/5/9/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/3/5/larger",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/9/5",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/1/0/larger",
+    "rewards": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/5/9",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/8/9/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/4/3/larger",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/9/8/smaller",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/0/1/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/0/8/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/3/4/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/1/0",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/4/3/smaller",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/2/1/larger",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/9/5/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/8/0/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/2/1/smaller",
+    "rewards": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/5/9/larger",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/2/6/larger",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/0/8/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/1/2/smaller",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/0/8/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/2/6/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/1/2/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/5/3/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/0/8",
+    "rewards": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/9/8/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/9/8/larger",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/7/6/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/8/9",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/6/2/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/6/2/larger",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/9/8",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/4/3/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/6/7/smaller",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/4/7/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/1/2/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/8/9/larger",
+    "rewards": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/6/7/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/1/0/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/9/5/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/2/1/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/0/8/larger",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/5/3/larger",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/7/4/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/3/5/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/1/2",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/2/6",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/8/0/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/0/1/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/0/1",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/5/9/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/5/3/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/3/5",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/4/3/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/0/1/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/7/6",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/9/8/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/3/5/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/2/1",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/1/2/larger",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/3/4/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/8/9/smaller",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/4/7",
+    "rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/4/7/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/2/1/second",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "copy",
+    "key": "copy/8/9/first",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "compare",
+    "key": "compare/6/2/smaller",
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "task": "add",
+    "key": "add/7/4",
+    "rewards": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

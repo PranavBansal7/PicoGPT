@@ -45,6 +45,9 @@ def make_results_markdown(
     test: dict[str, Any] | None,
 ) -> str:
     model = run_config["model"]
+    norm = {"rmsnorm": "RMSNorm", "layernorm": "LayerNorm"}[model.get("normalization", "rmsnorm")]
+    norm_position = model.get("norm_position", "pre").capitalize()
+    attention = model.get("attention_type", "mha").upper()
     training = run_config["training"]
     split = data_metadata["split"]
     dataset = data_metadata["dataset"]
@@ -72,8 +75,8 @@ saved run artifacts, never pre-filled estimates.
 | Width / heads / head dimension | {model['n_embd']} / {model['n_head']} / {model['n_embd'] // model['n_head']} |
 | MLP width | {model['intermediate_size']} |
 | Context length | {model['block_size']} |
-| Normalization | Pre-LN RMSNorm |
-| Attention | causal multi-head attention, RoPE, PyTorch SDPA |
+| Normalization | {norm_position}-LN {norm} |
+| Attention | causal {attention}, RoPE, PyTorch SDPA |
 | Decode optimization | per-layer inference KV cache |
 | Token embeddings | tied input/output embeddings |
 
@@ -147,7 +150,6 @@ def main(run_dir: Path) -> None:
     test = json.loads(test_path.read_text(encoding="utf-8")) if test_path.exists() else None
     report = make_results_markdown(config, data_metadata, summary, test)
     (run_dir / "RESULTS.md").write_text(report, encoding="utf-8")
-    (run_dir / "README.md").write_text(report, encoding="utf-8")
 
 
 if __name__ == "__main__":

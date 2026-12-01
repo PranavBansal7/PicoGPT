@@ -1,0 +1,277 @@
+[
+  {
+    "key": "add/8/1",
+    "chosen": [
+      29,
+      1
+    ],
+    "rejected": [
+      26,
+      1
+    ]
+  },
+  {
+    "key": "compare/4/5/smaller",
+    "chosen": [
+      24,
+      1
+    ],
+    "rejected": [
+      549,
+      1
+    ]
+  },
+  {
+    "key": "compare/7/9/larger",
+    "chosen": [
+      29,
+      1
+    ],
+    "rejected": [
+      1059,
+      1
+    ]
+  },
+  {
+    "key": "add/2/9",
+    "chosen": [
+      693,
+      1
+    ],
+    "rejected": [
+      549,
+      1
+    ]
+  },
+  {
+    "key": "add/2/8",
+    "chosen": [
+      549,
+      1
+    ],
+    "rejected": [
+      693,
+      1
+    ]
+  },
+  {
+    "key": "compare/3/2/smaller",
+    "chosen": [
+      22,
+      1
+    ],
+    "rejected": [
+      21,
+      1
+    ]
+  },
+  {
+    "key": "add/9/6",
+    "chosen": [
+      1105,
+      1
+    ],
+    "rejected": [
+      1335,
+      1
+    ]
+  },
+  {
+    "key": "compare/1/5/smaller",
+    "chosen": [
+      21,
+      1
+    ],
+    "rejected": [
+      20,
+      1
+    ]
+  },
+  {
+    "key": "add/1/3",
+    "chosen": [
+      24,
+      1
+    ],
+    "rejected": [
+      23,
+      1
+    ]
+  },
+  {
+    "key": "add/6/4",
+    "chosen": [
+      549,
+      1
+    ],
+    "rejected": [
+      833,
+      1
+    ]
+  },
+  {
+    "key": "add/5/7",
+    "chosen": [
+      833,
+      1
+    ],
+    "rejected": [
+      693,
+      1
+    ]
+  },
+  {
+    "key": "add/1/8",
+    "chosen": [
+      29,
+      1
+    ],
+    "rejected": [
+      26,
+      1
+    ]
+  },
+  {
+    "key": "add/3/7",
+    "chosen": [
+      549,
+      1
+    ],
+    "rejected": [
+      693,
+      1
+    ]
+  },
+  {
+    "key": "add/4/6",
+    "chosen": [
+      549,
+      1
+    ],
+    "rejected": [
+      29,
+      1
+    ]
+  },
+  {
+    "key": "compare/2/3/larger",
+    "chosen": [
+      23,
+      1
+    ],
+    "rejected": [
+      25,
+      1
+    ]
+  },
+  {
+    "key": "add/7/3",
+    "chosen": [
+      549,
+      1
+    ],
+    "rejected": [
+      693,
+      1
+    ]
+  },
+  {
+    "key": "add/7/5",
+    "chosen": [
+      833,
+      1
+    ],
+    "rejected": [
+      693,
+      1
+    ]
+  },
+  {
+    "key": "add/1/9",
+    "chosen": [
+      549,
+      1
+    ],
+    "rejected": [
+      21,
+      1
+    ]
+  },
+  {
+    "key": "add/4/2",
+    "chosen": [
+      26,
+      1
+    ],
+    "rejected": [
+      25,
+      1
+    ]
+  },
+  {
+    "key": "compare/5/4/larger",
+    "chosen": [
+      25,
+      1
+    ],
+    "rejected": [
+      4873,
+      1
+    ]
+  },
+  {
+    "key": "add/7/2",
+    "chosen": [
+      29,
+      1
+    ],
+    "rejected": [
+      549,
+      1
+    ]
+  },
+  {
+    "key": "compare/3/8/smaller",
+    "chosen": [
+      23,
+      1
+    ],
+    "rejected": [
+      25,
+      1
+    ]
+  },
+  {
+    "key": "compare/6/5/larger",
+    "chosen": [
+      26,
+      1
+    ],
+    "rejected": [
+      25,
+      1
+    ]
+  },
+  {
+    "key": "add/3/1",
+    "chosen": [
+      24,
+      1
+    ],
+    "rejected": [
+      25,
+      1
+    ]
+  },
+  {
+    "key": "add/5/1",
+    "chosen": [
+      26,
+      1
+    ],
+    "rejected": [
+      25,
+      1
+    ]
+  }
+]

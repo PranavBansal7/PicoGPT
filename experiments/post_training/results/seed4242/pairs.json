@@ -1,0 +1,214 @@
+[
+  {
+    "key": "compare/5/1/larger",
+    "chosen": [
+      25,
+      1
+    ],
+    "rejected": [
+      27,
+      1
+    ]
+  },
+  {
+    "key": "compare/7/9/larger",
+    "chosen": [
+      29,
+      1
+    ],
+    "rejected": [
+      27,
+      1
+    ]
+  },
+  {
+    "key": "compare/6/8/larger",
+    "chosen": [
+      28,
+      1
+    ],
+    "rejected": [
+      26,
+      1
+    ]
+  },
+  {
+    "key": "compare/6/1/larger",
+    "chosen": [
+      26,
+      1
+    ],
+    "rejected": [
+      27,
+      1
+    ]
+  },
+  {
+    "key": "compare/6/4/larger",
+    "chosen": [
+      26,
+      1
+    ],
+    "rejected": [
+      565,
+      26,
+      1
+    ]
+  },
+  {
+    "key": "compare/9/6/smaller",
+    "chosen": [
+      26,
+      1
+    ],
+    "rejected": [
+      27,
+      1
+    ]
+  },
+  {
+    "key": "compare/8/6/larger",
+    "chosen": [
+      28,
+      1
+    ],
+    "rejected": [
+      26,
+      1
+    ]
+  },
+  {
+    "key": "compare/2/4/larger",
+    "chosen": [
+      24,
+      1
+    ],
+    "rejected": [
+      22,
+      1
+    ]
+  },
+  {
+    "key": "compare/1/6/larger",
+    "chosen": [
+      26,
+      1
+    ],
+    "rejected": [
+      27,
+      1
+    ]
+  },
+  {
+    "key": "compare/5/0/larger",
+    "chosen": [
+      25,
+      1
+    ],
+    "rejected": [
+      25,
+      686,
+      299,
+      23
+    ]
+  },
+  {
+    "key": "compare/8/4/smaller",
+    "chosen": [
+      24,
+      1
+    ],
+    "rejected": [
+      22,
+      1
+    ]
+  },
+  {
+    "key": "compare/6/9/larger",
+    "chosen": [
+      29,
+      1
+    ],
+    "rejected": [
+      26,
+      1
+    ]
+  },
+  {
+    "key": "compare/5/4/larger",
+    "chosen": [
+      25,
+      1
+    ],
+    "rejected": [
+      27,
+      1
+    ]
+  },
+  {
+    "key": "compare/0/5/larger",
+    "chosen": [
+      25,
+      1
+    ],
+    "rejected": [
+      23,
+      1
+    ]
+  },
+  {
+    "key": "compare/6/4/smaller",
+    "chosen": [
+      24,
+      1
+    ],
+    "rejected": [
+      22,
+      1
+    ]
+  },
+  {
+    "key": "compare/6/1/smaller",
+    "chosen": [
+      21,
+      1
+    ],
+    "rejected": [
+      23,
+      1
+    ]
+  },
+  {
+    "key": "compare/3/7/larger",
+    "chosen": [
+      27,
+      1
+    ],
+    "rejected": [
+      29,
+      1
+    ]
+  },
+  {
+    "key": "compare/4/2/larger",
+    "chosen": [
+      24,
+      1
+    ],
+    "rejected": [
+      22,
+      1
+    ]
+  },
+  {
+    "key": "compare/4/6/smaller",
+    "chosen": [
+      24,
+      1
+    ],
+    "rejected": [
+      22,
+      1
+    ]
+  }
+]

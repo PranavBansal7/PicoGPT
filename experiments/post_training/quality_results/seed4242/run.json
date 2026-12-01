@@ -1,0 +1,249 @@
+{
+  "config": {
+    "batch_size": 24,
+    "group_size": 8,
+    "max_new_tokens": 4,
+    "warm_steps": 240,
+    "warm_eval_every": 60,
+    "branch_steps": 48,
+    "branch_eval_every": 12,
+    "warm_lr": 0.0003,
+    "continued_lr": 5e-05,
+    "dpo_lr": 1e-05,
+    "dpo_beta": 0.3,
+    "grpo_lr": 1e-05,
+    "seed": 4242,
+    "split_seed": 1337,
+    "threads": 4,
+    "device": "cpu",
+    "torch_version": "2.6.0+cpu",
+    "python": "3.10.11",
+    "checkpoint_sha256": "8adec77243d4c5d3ea8c51ead8b29aa2715ac39bdeabdd5a70b4ccf28941f0a2",
+    "tokenizer_sha256": "72717c272087bdd3c2291f1ea501bc2a0a9c904a588095c21a34b9627e084be1",
+    "n_parameters": 6622464
+  },
+  "training": {
+    "sft": {
+      "selected_step": 120,
+      "validation": [
+        {
+          "step": 60,
+          "correct": {
+            "standard": 41,
+            "validation_reworded": 32
+          }
+        },
+        {
+          "step": 120,
+          "correct": {
+            "standard": 68,
+            "validation_reworded": 58
+          }
+        },
+        {
+          "step": 180,
+          "correct": {
+            "standard": 67,
+            "validation_reworded": 57
+          }
+        },
+        {
+          "step": 240,
+          "correct": {
+            "standard": 66,
+            "validation_reworded": 58
+          }
+        }
+      ],
+      "training": {
+        "steps": 240,
+        "mean_loss": 0.42401547042827586,
+        "final_loss": 0.0032063371036201715,
+        "optimized_tokens": 11520,
+        "sampled_tokens": 0,
+        "sampled_responses": 0
+      },
+      "seconds": 49.46462090010755
+    },
+    "continued_sft": {
+      "selected_step": 36,
+      "validation": [
+        {
+          "step": 12,
+          "correct": {
+            "standard": 66,
+            "validation_reworded": 57
+          }
+        },
+        {
+          "step": 24,
+          "correct": {
+            "standard": 70,
+            "validation_reworded": 62
+          }
+        },
+        {
+          "step": 36,
+          "correct": {
+            "standard": 71,
+            "validation_reworded": 63
+          }
+        },
+        {
+          "step": 48,
+          "correct": {
+            "standard": 70,
+            "validation_reworded": 59
+          }
+        }
+      ],
+      "training": {
+        "steps": 48,
+        "mean_loss": 0.0938838655129075,
+        "final_loss": 0.07601571083068848,
+        "optimized_tokens": 2304,
+        "sampled_tokens": 0,
+        "sampled_responses": 0
+      },
+      "seconds": 13.044197299983352
+    },
+    "dpo": {
+      "selected_step": 12,
+      "validation": [
+        {
+          "step": 12,
+          "correct": {
+            "standard": 69,
+            "validation_reworded": 56
+          }
+        },
+        {
+          "step": 24,
+          "correct": {
+            "standard": 69,
+            "validation_reworded": 53
+          }
+        },
+        {
+          "step": 36,
+          "correct": {
+            "standard": 67,
+            "validation_reworded": 53
+          }
+        },
+        {
+          "step": 48,
+          "correct": {
+            "standard": 67,
+            "validation_reworded": 53
+          }
+        }
+      ],
+      "training": {
+        "steps": 48,
+        "mean_loss": 0.3536113578205307,
+        "final_loss": 0.2918708622455597,
+        "optimized_tokens": 5188,
+        "sampled_tokens": 499,
+        "sampled_responses": 250,
+        "pair_collection": {
+          "prompts": 1000,
+          "pairs": 2000,
+          "pairs_by_task": {
+            "compare": 800,
+            "copy": 800,
+            "add": 400
+          },
+          "chosen_source": "task generator's verified canonical answer",
+          "rejected_sources": {
+            "constructed_numeric": 952,
+            "constructed_repetition": 1000,
+            "sampled_numeric": 48
+          },
+          "sampled_responses": 250,
+          "sampled_tokens": 499
+        }
+      },
+      "seconds": 30.295409600017592
+    },
+    "grpo": {
+      "selected_step": 12,
+      "validation": [
+        {
+          "step": 12,
+          "correct": {
+            "standard": 69,
+            "validation_reworded": 58
+          }
+        },
+        {
+          "step": 24,
+          "correct": {
+            "standard": 67,
+            "validation_reworded": 58
+          }
+        },
+        {
+          "step": 36,
+          "correct": {
+            "standard": 68,
+            "validation_reworded": 57
+          }
+        },
+        {
+          "step": 48,
+          "correct": {
+            "standard": 69,
+            "validation_reworded": 58
+          }
+        }
+      ],
+      "training": {
+        "steps": 48,
+        "requested_steps": 48,
+        "group_budget": 288,
+        "completion": "finished",
+        "groups": 165,
+        "mixed_groups": 53,
+        "retained_groups": 47,
+        "empty_rounds": 0,
+        "groups_by_task": {
+          "copy": {
+            "groups": 63,
+            "all_correct": 53,
+            "mixed": 10,
+            "retained": 8
+          },
+          "compare": {
+            "groups": 73,
+            "all_correct": 50,
+            "mixed": 23,
+            "retained": 20
+          },
+          "add": {
+            "groups": 29,
+            "mixed": 20,
+            "retained": 19,
+            "all_wrong": 7,
+            "all_correct": 2
+          }
+        },
+        "mixed_group_rate": 0.3212121212121212,
+        "sampled_responses": 1320,
+        "mean_reward": 0.8340909090909091,
+        "format_validity": 0.9977272727272727,
+        "sampled_tokens": 2638,
+        "optimized_tokens": 1500,
+        "mean_loss": -0.0056672355470558005,
+        "final_loss": -0.01864144206047058,
+        "clip_fraction": 0.012,
+        "clip_epsilon": 0.15,
+        "kl_beta": 0.08,
+        "learning_rate": 1e-05,
+        "group_size": 8,
+        "mixed_groups_per_update_target": 2
+      },
+      "seconds": 16.90024960017763
+    }
+  }
+}

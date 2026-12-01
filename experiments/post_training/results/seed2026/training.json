@@ -1,0 +1,100 @@
+{
+  "stages": {
+    "sft": {
+      "steps": 160,
+      "mean_loss": 0.39209732373565204,
+      "final_loss": 0.017680102959275246,
+      "optimized_tokens": 7680,
+      "sampled_tokens": 0,
+      "sampled_responses": 0
+    },
+    "pilot": {
+      "overall": {
+        "n": 100,
+        "mixed": 12,
+        "all_right": 60,
+        "all_wrong": 28,
+        "mixed_fraction": 0.12,
+        "all_right_fraction": 0.6,
+        "all_wrong_fraction": 0.28
+      },
+      "by_task": {
+        "add": {
+          "n": 20,
+          "mixed": 2,
+          "all_right": 0,
+          "all_wrong": 18,
+          "mixed_fraction": 0.1,
+          "all_right_fraction": 0.0,
+          "all_wrong_fraction": 0.9
+        },
+        "compare": {
+          "n": 40,
+          "mixed": 10,
+          "all_right": 20,
+          "all_wrong": 10,
+          "mixed_fraction": 0.25,
+          "all_right_fraction": 0.5,
+          "all_wrong_fraction": 0.25
+        },
+        "copy": {
+          "n": 40,
+          "mixed": 0,
+          "all_right": 40,
+          "all_wrong": 0,
+          "mixed_fraction": 0.0,
+          "all_right_fraction": 1.0,
+          "all_wrong_fraction": 0.0
+        }
+      },
+      "eligible": [
+        "add",
+        "compare"
+      ],
+      "sampled_tokens": 1600,
+      "seconds": 3.7032186000142246
+    },
+    "continued_sft": {
+      "steps": 48,
+      "mean_loss": 0.007420446278653496,
+      "final_loss": 0.0012940820306539536,
+      "optimized_tokens": 2304,
+      "sampled_tokens": 0,
+      "sampled_responses": 0
+    },
+    "pair_collection": {
+      "groups": 150,
+      "mixed_groups": 34,
+      "mixed_group_rate": 0.22666666666666666,
+      "all_correct_groups": 114,
+      "all_wrong_groups": 2,
+      "pairs": 34,
+      "valid_negative_pairs": 33,
+      "sampled_tokens": 2403,
+      "sampled_responses": 1200,
+      "seconds": 4.740482999943197
+    },
+    "dpo": {
+      "steps": 48,
+      "mean_loss": 0.3119097997744878,
+      "final_loss": 0.161739781498909,
+      "optimized_tokens": 4688,
+      "sampled_tokens": 0,
+      "sampled_responses": 0
+    },
+    "grpo": {
+      "steps": 48,
+      "mean_loss": -0.004860683085162287,
+      "final_loss": 3.775970469632739e-07,
+      "optimized_tokens": 2306,
+      "sampled_tokens": 1153,
+      "sampled_responses": 576,
+      "groups": 72,
+      "mixed_groups": 13,
+      "mixed_group_rate": 0.18055555555555555,
+      "mean_reward": 0.921875,
+      "format_validity": 0.9982638888888888
+    }
+  },
+  "skipped": {}
+}
